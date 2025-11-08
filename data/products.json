@@ -1,0 +1,18 @@
+[
+    {
+      "slug": "lensclear",
+      "title": "LensClear",
+      "short": "IoT-powered automated CCTV lens-cleaning system",
+      "description": "LensClear senses moisture and debris and automatically cleans CCTV lenses to maintain uninterrupted, clear surveillance.",
+      "features": ["Automatic sensing", "Low-power actuator", "Cloud reporting", "Easy retrofit"],
+      "specs": {"weight":"450g","power":"5W","dimensions":"120x60x40mm"}
+    },
+    {
+      "slug": "future-sensor",
+      "title": "FutureSensor",
+      "short": "Pipeline Product — smart environmental sensor",
+      "description": "A modular sensor for smart-city deployments (coming soon).",
+      "features": ["Modular", "LoRaWAN ready"],
+      "specs": {"status":"R&D"}
+    }
+  ]
